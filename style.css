@@ -1,0 +1,88 @@
+body{
+margin: 0;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.header{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+}
+
+nav{
+    background-color: rgb(73, 64, 64);
+    padding: 15px 10px;
+}
+
+nav a{
+    padding: 5px;
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+}
+
+nav a:hover{
+    color: rgb(172, 132, 132);
+}
+
+.imgs{
+    margin-bottom: 35px;
+}
+
+.imgb{
+    width: 200px;
+}
+
+.introdiv{
+    justify-content: space-around;
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.introtext{
+    text-align: center;
+}
+
+.About{
+    margin-bottom: 60px;
+}
+
+.contacts{
+    width: 65%;
+    margin: 0 auto;
+    padding: 7px;
+}
+
+.h3{
+    color: rgb(87, 121, 82);
+}
+
+label{
+    margin-left: 250px;
+    margin-bottom: 20px;
+    font-size: large;
+    font-weight: bolder;
+    color: rgb(87, 121, 82);
+}
+
+.btn{
+    margin: 20px 0px 0px 240px;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    border: 3px solid black;
+    background-color: aliceblue;
+}
+
+.footer{
+    color: black;
+    background-color: #F0F0F0;
+    text-align: center;
+    padding: 5px;
+
+}
